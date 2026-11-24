@@ -1,0 +1,121 @@
+/* Экран из макета design/v2/_src, область .s-funnel */
+.s-funnel .flow{padding:26px 26px 22px}
+.s-funnel .flow .ch{margin-bottom:6px}
+.s-funnel .flow .lead{font-size:13.5px;color:var(--ink2);font-weight:600;margin:0 0 18px}
+.s-funnel .steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;position:relative}
+.s-funnel .stp{padding:0 10px;min-width:0}
+.s-funnel .stp .k{font-size:12px;font-weight:800;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.s-funnel .stp .v{font-size:25px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-top:3px;white-space:nowrap}
+.s-funnel .stp .s{font-size:11.5px;color:var(--ink3);font-weight:700;margin-top:2px;white-space:nowrap}
+.s-funnel .stp.ad .v{color:var(--ad-d)}
+.s-funnel .stp.mo .v{color:var(--mo-d)}
+.s-funnel .ribbon{margin:14px 0 0;position:relative}
+.s-funnel .ribbon svg{display:block;width:100%;height:auto}
+.s-funnel .convs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:10px}
+.s-funnel .cv{height:24px;position:relative}
+.s-funnel .cv span{position:absolute;left:0;transform:translateX(-50%);font-size:12px;font-weight:800;background:var(--sub);color:var(--ink);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.s-funnel .cv.weak span{background:var(--bad);color:#fff}
+.s-funnel .seam{position:absolute;top:-8px;bottom:-8px;width:0;border-left:2px dashed #111318;opacity:.55}
+.s-funnel .seam-l{position:absolute;top:4px;margin-left:10px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 11px;white-space:nowrap}
+.s-funnel .weak-note{margin-top:18px;display:flex;align-items:center;gap:12px;background:var(--bad-s);border-radius:18px;padding:12px 16px;color:var(--bad-d);font-weight:700;font-size:13.5px}
+.s-funnel .weak-note b{font-weight:800}
+.s-funnel .weak-note .tag{background:var(--bad);color:#fff;border-radius:10px;padding:4px 9px;font-size:11.5px;font-weight:800;white-space:nowrap;text-transform:uppercase;letter-spacing:.04em}
+.s-funnel .vflow{display:none}
+.s-funnel .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:20px;margin-top:20px;align-items:start}
+.s-funnel .sync{background:var(--mo-s);border-radius:28px;padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.s-funnel .sync.warn{background:var(--warn-s)}
+.s-funnel .sync .top2{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.s-funnel .sync h2{margin:0;font-size:18px;font-weight:800;letter-spacing:-.02em}
+.s-funnel .sync .ok{font-size:12px;font-weight:800;background:var(--mo);color:#fff;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.s-funnel .sync .big{font-size:56px;font-weight:800;letter-spacing:-.045em;line-height:.95;color:var(--mo-d)}
+.s-funnel .sync .big small{font-size:16px;font-weight:700;color:var(--ink2);letter-spacing:0;margin-left:8px}
+.s-funnel .sync p{margin:0;font-size:14px;font-weight:600;color:var(--ink2)}
+.s-funnel .sync p b{color:var(--ink)}
+.s-funnel .sbar{display:flex;flex-direction:column;gap:8px}
+.s-funnel .sbar div{display:grid;grid-template-columns:86px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:12.5px;font-weight:700;color:var(--ink2)}
+.s-funnel .sbar div b{color:var(--ink);text-align:right}
+.s-funnel .sbar .t{height:12px;border-radius:99px;background:rgba(255,255,255,.7);position:relative;overflow:hidden}
+.s-funnel .sbar .t i{position:absolute;inset:0 auto 0 0;border-radius:99px;transform-origin:left;animation:grow .5s .3s both}
+.s-funnel .sbar .t em{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);opacity:.5}
+.s-funnel .sync .hint{font-size:12.5px;color:var(--ink2);font-weight:600}
+.s-funnel .dtab{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(5,minmax(0,.8fr)) minmax(0,1.5fr);gap:8px;align-items:center}
+.s-funnel .dhead{font-size:11.5px;font-weight:800;color:var(--ink3);text-transform:uppercase;letter-spacing:.04em;padding:0 10px 8px;border-bottom:1px solid var(--line)}
+.s-funnel .dhead span{text-align:right}
+.s-funnel .dhead span:first-child{text-align:left}
+.s-funnel .dhead .m{box-shadow:inset 0 -3px 0 var(--ad);padding-bottom:6px}
+.s-funnel .dhead .t{box-shadow:inset 0 -3px 0 var(--mo);padding-bottom:6px}
+.s-funnel .dline{padding:12px 10px;border-radius:18px;transition:background .12s}
+.s-funnel .dline:hover{background:var(--sub)}
+.s-funnel .dline+.dline{border-top:1px solid var(--line)}
+.s-funnel .dline>span{text-align:right;font-weight:800;font-size:14px}
+.s-funnel .dline .nm{display:flex;align-items:center;gap:10px;text-align:left}
+.s-funnel .dline .nm i{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800;font-size:14px;flex:none}
+.s-funnel .dline .nm b{font-size:14px;font-weight:800;line-height:1.2}
+.s-funnel .dline .over{color:var(--bad-d)}
+.s-funnel .dline .mob,.s-funnel .heat .rn .short{display:none}
+.s-funnel .dline small{display:block;font-size:11px;color:var(--ink3);font-weight:700}
+.s-funnel .rb{display:grid;grid-template-columns:minmax(0,1fr) 62px;gap:8px;align-items:center}
+.s-funnel .rb .t{position:relative;height:10px;background:var(--sub);border-radius:99px}
+.s-funnel .rb .t::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--line)}
+.s-funnel .rb .t i{position:absolute;top:0;bottom:0;border-radius:99px}
+.s-funnel .rb b{text-align:right;font-size:14px;font-weight:800}
+.s-funnel .rb b.pos{color:var(--mo-d)}
+.s-funnel .rb b.neg{color:var(--bad-d)}
+.s-funnel .dtot{background:var(--ink);color:#fff;border-radius:18px;margin-top:8px}
+.s-funnel .dtot:hover{background:var(--ink)}
+.s-funnel .dtot .nm b{color:#fff}
+.s-funnel .dtot small{color:rgba(255,255,255,.6)}
+.s-funnel .dtot .rb .t{background:rgba(255,255,255,.15)}
+.s-funnel .dtot .rb b.pos{color:#5BE09F}
+.s-funnel .heat{display:grid;grid-template-columns:170px repeat(6,minmax(0,1fr));gap:6px;align-items:center}
+.s-funnel .heat .mh{font-size:12px;font-weight:800;color:var(--ink3);text-align:center;padding-bottom:2px}
+.s-funnel .heat .rn{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800}
+.s-funnel .heat .rn i{width:10px;height:10px;border-radius:50%}
+.s-funnel .heat .rn small{display:block;font-size:11px;color:var(--ink3);font-weight:700}
+.s-funnel .cell{height:52px;border-radius:16px;display:grid;place-items:center;font-size:14px;font-weight:800;cursor:default;transition:transform .12s,box-shadow .12s}
+.s-funnel .cell:hover{transform:translateY(-2px);box-shadow:0 8px 18px -10px rgba(17,19,24,.4)}
+.s-funnel .cell.g1{background:#0C9A56;color:#fff}
+.s-funnel .cell.g2{background:#8FDDB4;color:#063F22}
+.s-funnel .cell.y{background:#FFD27A;color:#5C3A00}
+.s-funnel .cell.r{background:#E1393C;color:#fff}
+.s-funnel .cell.na{background:var(--sub);color:var(--ink3);font-weight:700;font-size:12px}
+.s-funnel .cell.now{outline:2px solid var(--ink);outline-offset:2px}
+.s-funnel .hleg{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12px;font-weight:700;color:var(--ink2)}
+.s-funnel .hleg span{display:flex;align-items:center;gap:6px}
+.s-funnel .hleg i{width:16px;height:12px;border-radius:4px}
+@media (max-width:640px){.s-funnel .flow{padding:18px}
+.s-funnel .steps,.s-funnel .convs,.s-funnel .ribbon,.s-funnel .weak-note.desk{display:none}
+.s-funnel .vflow{display:flex;flex-direction:column;gap:0}
+.s-funnel .vs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:end;padding:8px 0}
+.s-funnel .vs .k{font-size:12.5px;font-weight:800;color:var(--ink2)}
+.s-funnel .vs .v{font-size:20px;font-weight:800;letter-spacing:-.02em;text-align:right;line-height:1.1}
+.s-funnel .vs.ad .v{color:var(--ad-d)}
+.s-funnel .vs.mo .v{color:var(--mo-d)}
+.s-funnel .vs .bar{grid-column:1 / 3;height:14px;border-radius:99px;transform-origin:left;animation:grow .6s both}
+.s-funnel .vs .s{grid-column:1 / 3;font-size:11.5px;color:var(--ink3);font-weight:700}
+.s-funnel .vc{align-self:flex-start;margin:2px 0;font-size:12px;font-weight:800;background:var(--sub);border-radius:999px;padding:3px 10px}
+.s-funnel .vc.weak{background:var(--bad);color:#fff}
+.s-funnel .vseam{margin:8px 0;padding:8px 12px;border-radius:12px;background:var(--ink);color:#fff;font-size:12px;font-weight:800;text-align:center}
+.s-funnel .row2{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+.s-funnel .sync{border-radius:24px;padding:18px}
+.s-funnel .sync .big{font-size:46px}
+.s-funnel .dtab{grid-template-columns:minmax(0,1fr) auto}
+.s-funnel .dhead{display:none}
+.s-funnel .dline>span.hm{display:none}
+.s-funnel .dline .rb{grid-column:1 / 3}
+.s-funnel .dline{padding:12px 6px}
+.s-funnel .heat{grid-template-columns:76px repeat(6,minmax(0,1fr));gap:4px}
+.s-funnel .heat .rn{font-size:11.5px}
+.s-funnel .heat .rn small{display:none}
+.s-funnel .cell{height:40px;border-radius:11px;font-size:11px}
+.s-funnel .ch .aside{display:none}
+.s-funnel .dline .mob{display:block}
+.s-funnel .dline .desk-s{display:none}
+.s-funnel .heat{grid-template-columns:62px repeat(5,minmax(0,1fr))}
+.s-funnel .heat .h0{display:none}
+.s-funnel .heat .rn .full{display:none}
+.s-funnel .heat .rn .short{display:inline}
+.s-funnel .heat .rn i{display:none}
+.s-funnel .cell{font-size:11.5px;letter-spacing:-.02em}
+.s-funnel .hleg{gap:8px 12px}
+}

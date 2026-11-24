@@ -1,0 +1,64 @@
+/* Экран из макета design/v2/_src, область .s-connections */
+.s-connections .cw{max-width:980px}
+.s-connections .hero{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:26px;align-items:center;padding:24px 28px}
+.s-connections .hero .n{font-size:64px;font-weight:800;letter-spacing:-.045em;line-height:.9}
+.s-connections .hero .n small{font-size:22px;color:var(--ink3);letter-spacing:-.01em;margin-left:4px}
+.s-connections .hero h1{margin:0 0 4px;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.s-connections .hero p{margin:0 0 14px;font-size:14px;color:var(--ink2);font-weight:600}
+.s-connections .segs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.s-connections .segs i{height:12px;border-radius:99px;transform-origin:left;animation:grow .4s both}
+.s-connections .segs i.ok{background:var(--mo)}
+.s-connections .segs i.warn{background:var(--warn-b)}
+.s-connections .segs i.bad{background:var(--bad)}
+.s-connections .hero .re{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.s-connections .hero .re span{font-size:12px;color:var(--ink3);font-weight:700}
+.s-connections .btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:999px;padding:11px 18px;font-weight:800;font-size:13.5px}
+.s-connections .btn:hover{background:#2A2D36}
+.s-connections .btn .ic{width:16px;height:16px}
+.s-connections .allok{display:none;align-items:center;gap:14px;background:var(--mo-s);color:var(--mo-d);border-radius:22px;padding:16px 20px;font-weight:800;font-size:15px;margin-bottom:16px}
+.s-connections .allok .ck{width:36px;height:36px;border-radius:50%;background:var(--mo);display:grid;place-items:center;color:#fff;flex:none}
+.s-connections .allok span{font-weight:600;color:var(--ink2);font-size:13.5px;margin-left:auto}
+.s-connections .list{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.s-connections .stp{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:18px 22px;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:6px 16px;align-items:center}
+.s-connections .stp .dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;grid-row:1 / 3}
+.s-connections .stp.ok .dot{background:var(--mo)}
+.s-connections .stp.warn .dot{background:var(--warn-b);color:#3D2600}
+.s-connections .stp.bad .dot{background:var(--bad)}
+.s-connections .stp .dot svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.s-connections .stp .t{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.s-connections .stp .t b{font-size:16px;font-weight:800;letter-spacing:-.01em}
+.s-connections .stp .t em{font-style:normal;font-size:11.5px;font-weight:800;color:var(--ink3)}
+.s-connections .stp .d{font-size:13.5px;color:var(--ink2);font-weight:600;grid-column:2}
+.s-connections .stp .lab{font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap;grid-row:1 / 3;grid-column:3}
+.s-connections .stp.ok .lab{background:var(--mo-s);color:var(--mo-d)}
+.s-connections .stp.warn .lab{background:var(--warn-s);color:var(--warn)}
+.s-connections .stp.bad .lab{background:var(--bad-s);color:var(--bad-d)}
+.s-connections .stp.warn{box-shadow:0 0 0 2px var(--warn-b),var(--sh)}
+.s-connections .fix{grid-column:2 / 4;margin-top:10px;background:var(--warn-s);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.s-connections .fix h3{margin:0;font-size:13px;font-weight:800;display:flex;align-items:center;gap:10px}
+.s-connections .fix h3 a{margin-left:auto;font-size:12px;color:var(--ad-d);background:#fff;border-radius:999px;padding:4px 10px;font-weight:800}
+.s-connections .fix ol{margin:0;padding-left:20px;font-size:13.5px;font-weight:600;color:#4A3610;display:flex;flex-direction:column;gap:4px}
+.s-connections .fix ol code,.s-connections .code code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+.s-connections .fix ol code{background:#fff;border-radius:6px;padding:1px 6px}
+.s-connections .code{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 10px 10px 14px}
+.s-connections .code code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;color:var(--ink)}
+.s-connections .fix[hidden]{display:none}
+.s-connections .copy{background:var(--ink);color:#fff;border-radius:10px;padding:8px 12px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.s-connections .copy.done{background:var(--mo)}
+.s-connections .demo-toggle{margin-top:22px;font-size:13px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:8px}
+.s-connections .demo-toggle button{color:var(--ad-d);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.s-connections .hero{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px}
+.s-connections .hero .re{align-items:stretch}
+.s-connections .hero .n{font-size:52px}
+.s-connections .stp{grid-template-columns:36px minmax(0,1fr);padding:16px}
+.s-connections .stp .dot{width:36px;height:36px;grid-row:auto}
+.s-connections .stp .lab{grid-row:auto;grid-column:2;justify-self:start}
+.s-connections .fix{grid-column:1 / 3}
+}
+.s-connections .fix p{margin:0;font-size:13.5px;font-weight:600;color:#4A3610;line-height:1.45}
+.s-connections .fix{background:var(--warn-s)}
+.s-connections .stp.bad .fix{background:var(--bad-s)}
+.s-connections .stp.bad .fix p{color:var(--bad-d)}
+.s-connections .btn:disabled{opacity:.7;cursor:progress}
+.s-connections .allok{display:flex}
+.s-connections .hero{display:grid}
